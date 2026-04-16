@@ -1,0 +1,2 @@
+# Xoji-rasmlari
+Sizni rasmlarizmmi
